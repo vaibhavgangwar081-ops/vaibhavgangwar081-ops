@@ -1,107 +1,20 @@
-
-<svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="1200" height="500" viewBox="0 0 1200 500">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
 <defs>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#247bff"/>
-    <stop offset="1" stop-color="#ff354f"/>
-  </linearGradient>
-
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#247bff" stop-opacity=".05"/>
-    <stop offset=".5" stop-color="#247bff"/>
-    <stop offset="1" stop-color="#ff354f" stop-opacity=".7"/>
-  </linearGradient>
-
-  <filter id="glow">
-    <feGaussianBlur stdDeviation="7" result="b"/>
-    <feMerge>
-      <feMergeNode in="b"/>
-      <feMergeNode in="SourceGraphic"/>
-    </feMerge>
-  </filter>
-
-  <clipPath id="portraitClip">
-    <rect x="714" y="48" width="402" height="404" rx="20"/>
-  </clipPath>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#247bff" stop-opacity=".05"/><stop offset=".5" stop-color="#247bff"/><stop offset="1" stop-color="#ff354f" stop-opacity=".7"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-
 <rect width="1200" height="500" rx="28" fill="#070b16"/>
-
-<g opacity=".18" fill="#8da9d6">
-  <circle cx="60" cy="65" r="1.5"/>
-  <circle cx="1100" cy="70" r="1.5"/>
-  <circle cx="1070" cy="430" r="1.5"/>
-  <circle cx="150" cy="420" r="1.5"/>
-</g>
-
-<text x="72" y="83" fill="#4b91ff"
-      font-family="Arial,sans-serif" font-size="18"
-      font-weight="700" letter-spacing="4">
-  PERSONAL DEVELOPER PROFILE / 2026
-</text>
-
-<path d="M72 108h78" stroke="url(#edge)"
-      stroke-width="5" stroke-linecap="round"/>
-
-<text x="72" y="220" fill="#f5f7ff"
-      font-family="Arial,sans-serif" font-size="78"
-      font-weight="800" letter-spacing="-3">
-  VAIBHAV
-</text>
-
-<text x="72" y="302" fill="#f5f7ff"
-      font-family="Arial,sans-serif" font-size="78"
-      font-weight="800" letter-spacing="-3">
-  PATEL<tspan fill="#247bff">.</tspan>
-</text>
-
-<text x="76" y="355" fill="#70a8ff"
-      font-family="Courier New,monospace"
-      font-size="17" letter-spacing="3">
-  CSE STUDENT / BUILDER
-</text>
-
-<text x="76" y="393" fill="#a8b3c8"
-      font-family="Arial,sans-serif" font-size="20">
-  Building clean code and practical web experiences.
-</text>
-
-<rect x="72" y="425" width="440" height="42"
-      rx="12" fill="#101b31" stroke="#263b60"/>
-
-<text x="94" y="452" fill="#dce7ff"
-      font-family="Courier New,monospace" font-size="15">
-  INVERTIS UNIVERSITY • B.TECH CSE
-</text>
-
-<!-- Portrait frame -->
-<rect x="700" y="34" width="430" height="432"
-      rx="28" fill="#0c1425"
-      stroke="url(#edge)" stroke-width="3" filter="url(#glow)"/>
-
-<!-- Portrait image -->
-<image
-  x="714" y="48"
-  width="402" height="404"
-  xlink:href="https://raw.githubusercontent.com/vaibhavgangwar081-ops/vaibhavgangwar081-ops/main/vaibhav-portrait.webp"
-  preserveAspectRatio="xMidYMid slice"
-  clip-path="url(#portraitClip)"
-/>
-
-<rect x="714" y="48" width="402" height="404"
-      rx="20" fill="none" stroke="#29466f"
-      stroke-width="1.5"/>
-
-<rect x="730" y="418" width="260" height="25"
-      rx="6" fill="#070b16" opacity=".85"/>
-
-<text x="744" y="435" fill="#dce7ff"
-      font-family="Courier New,monospace"
-      font-size="12" letter-spacing="2">
-  BUILD / LEARN / ITERATE
-</text>
-
+<g opacity=".18" fill="#8da9d6"><circle cx="60" cy="65" r="1.5"/><circle cx="1100" cy="70" r="1.5"/><circle cx="1070" cy="430" r="1.5"/><circle cx="150" cy="420" r="1.5"/></g>
+<text x="72" y="83" fill="#4b91ff" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">PERSONAL DEVELOPER PROFILE / 2026</text>
+<path d="M72 108h78" stroke="url(#edge)" stroke-width="5" stroke-linecap="round"/>
+<text x="72" y="220" fill="#f5f7ff" font-family="Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="-3">VAIBHAV</text>
+<text x="72" y="302" fill="#f5f7ff" font-family="Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="-3">PATEL<tspan fill="#247bff">.</tspan></text>
+<text x="76" y="355" fill="#70a8ff" font-family="Courier New,monospace" font-size="17" letter-spacing="3">CSE STUDENT  /  BUILDER</text>
+<text x="76" y="393" fill="#a8b3c8" font-family="Arial,sans-serif" font-size="20">Building clean code and practical web experiences.</text>
+<rect x="72" y="425" width="440" height="42" rx="12" fill="#101b31" stroke="#263b60"/>
+<text x="94" y="452" fill="#dce7ff" font-family="Courier New,monospace" font-size="15">INVERTIS UNIVERSITY  •  B.TECH CSE</text>
+<rect x="700" y="34" width="430" height="432" rx="28" fill="#0c1425" stroke="url(#edge)" stroke-width="3" filter="url(#glow)"/>
+<rect x="714" y="48" width="402" height="404" rx="20" fill="none" stroke="#29466f" stroke-width="1.5"/>
+<text x="730" y="438" fill="#7f9ac5" font-family="Courier New,monospace" font-size="12" letter-spacing="2">BUILD  /  LEARN  /  ITERATE</text>
 </svg>
