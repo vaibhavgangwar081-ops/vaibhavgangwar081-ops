@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient></defs>
+<rect width="1200" height="380" rx="26" fill="#070b16"/>
+<text x="42" y="55" fill="#4b91ff" font-family="Arial" font-size="22" font-weight="700" letter-spacing="3">04 / OPEN CHANNEL</text>
+<text x="42" y="125" fill="#f5f7ff" font-family="Arial" font-size="48" font-weight="700">BUILD. SHARE. GROW.</text>
+<text x="44" y="165" fill="#a8b3c8" font-family="Arial" font-size="22">Good work gets better when ideas move.</text>
+<rect x="650" y="82" width="490" height="100" rx="18" fill="#101b31" stroke="url(#g)" stroke-width="2"/>
+<text x="685" y="120" fill="#70a8ff" font-family="Courier New" font-size="15" letter-spacing="2">PRIMARY CONNECTION</text>
+<text x="685" y="155" fill="#f5f7ff" font-family="Arial" font-size="29" font-weight="700">GITHUB</text>
+<text x="650" y="235" fill="#70a8ff" font-family="Courier New" font-size="15" letter-spacing="2">CODE / PROJECTS / PROGRESS</text>
+<text x="650" y="274" fill="#e7eefc" font-family="Arial" font-size="23">Explore the work and follow along.</text>
+<path d="M44 315h1090" stroke="#263b60" stroke-width="2"/>
+<text x="44" y="350" fill="#7f9ac5" font-family="Courier New" font-size="15" letter-spacing="3">ONE PROFILE. MANY BUILDS.</text>
+</svg>
