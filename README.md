@@ -276,18 +276,6 @@ SYSTEM PROJECTS   [█████████████▒▒▒▒▒▒▒�
 ---
 
 ## 📊 `GITHUB.ACTIVITY`
-## 🌐 `MY.PORTFOLIO`
-
-\<div align="center">
-
-\<a href="[https://vaibhav-patel-portfolio-two.vercel.app](https://vaibhav-patel-portfolio-two.vercel.app)" target="\_blank">   \<img src="[https://img.shields.io/badge/🚀\_LIVE_PORTFOLIO-00C853?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/🚀_LIVE_PORTFOLIO-00C853?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Portfolio"/> \</a>
-
-\<a href="[https://github.com/vaibhavgangwar081-ops/vaibhav-patel-portfolio](https://github.com/vaibhavgangwar081-ops/vaibhav-patel-portfolio)" target="\_blank">   \<img src="[https://img.shields.io/badge/💻\_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Portfolio Source Code"/> \</a>
-
-**Explore my personal portfolio to discover my projects, technical skills, learning journey and leadership experience.**
-
-\</div>
-
 ---
 
 
