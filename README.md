@@ -1,207 +1,285 @@
-<div align="center">
+ <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Vaibhav Patel — Developer Profile"/>
+<img src="./hero.svg" alt="Vaibhav Patel — Cinematic Developer Introduction" width="100%">
 
-<img src="assets/vaibhav-portrait.webp" width="310" alt="Vaibhav Patel illustrated portrait"/>
+# VAIBHAV PATEL
 
-**BUILDING CLEAN CODE & PRACTICAL WEB EXPERIENCES**
+### CSE STUDENT &nbsp;·&nbsp; DEVELOPER &nbsp;·&nbsp; PROBLEM SOLVER
 
-<img src="https://img.shields.io/badge/FOCUS-PROBLEM%20SOLVING-247BFF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LEARNING-JAVA-7B2CBF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NEXT-DSA-247BFF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/STATUS-BUILDING%20PROJECTS-FF354F?style=for-the-badge" />
+**Building Clean Code & Scalable Web Applications.**
+
+[GitHub Profile](https://github.com/vaibhavgangwar081-ops) &nbsp; • &nbsp; [Portfolio](https://vaibhav-patel-portfolio-two.vercel.app)
+
+<br>
+
+`ARTIFICIAL INTELLIGENCE` &nbsp; `WEB DEVELOPMENT` &nbsp; `AUTOMATION` &nbsp; `PROBLEM SOLVING`
 
 </div>
 
 ---
 
-## 01 / ABOUT — THE PERSON BEHIND THE BUILDS
+## 01 / ABOUT ME
 
-<img src="assets/about-life.svg" width="100%" alt="About Vaibhav and interests"/>
+<img src="./about-life.svg" alt="About Vaibhav — Personal Developer Dashboard" width="100%">
 
-- 🎓 **B.Tech Computer Science Engineering student** at **Invertis University**
-- 🌐 **HTML & CSS** fundamentals completed
-- ☕ **Java** — currently learning
-- 🧠 **Data Structures & Algorithms** — next on the roadmap
-- 🤖 Exploring **AI, Computer Vision & Automation** through projects
-- ⚡ Interested in **IoT, Web Development & Practical Problem Solving**
-- 🛠️ Learning by building, testing and improving
+I'm **Vaibhav Patel**, a B.Tech Computer Science Engineering student at **Invertis University**.
 
-I don't want to learn everything at once. My current approach is simple:
+I'm passionate about building practical technology solutions, exploring emerging technologies and turning ideas into working projects.
+
+My interests include:
+
+- Artificial Intelligence
+- Computer Vision
+- Automation
+- Internet of Things (IoT)
+- Web Development
+- Practical Problem Solving
+
+I believe in learning by building, experimenting and improving through real-world challenges.
+
+<div align="center">
+
+### MY DEVELOPMENT PHILOSOPHY
 
 **UNDERSTAND → BUILD → BREAK → FIX → IMPROVE**
 
----
-
-## 02 / CURRENT FOCUS — BUILD THE FOUNDATION
-
-<div align="center">
-<img src="assets/stack.svg" width="100%" alt="Technology stack orbit"/>
 </div>
 
-| Stage | Focus | Status |
-|:---:|---|:---:|
-| `01` | HTML | ✓ Completed |
-| `02` | CSS | ✓ Completed |
-| `03` | Java | ⏳ Currently learning |
-| `04` | Data Structures & Algorithms | Next |
+---
 
-**Java learning path**
+## 02 / CURRENT LEARNING FOCUS
 
-```text
-JAVA
- ├── Programming Fundamentals
- ├── Object-Oriented Programming
- ├── Problem Solving
- ▼
-DATA STRUCTURES & ALGORITHMS
- ▼
-STRONGER DEVELOPMENT PROJECTS
-```
+<div align="center">
 
-Currently, my priority is to build a solid programming foundation with **Java** before moving into **DSA**.
+<img src="./vaibhav-portrait.webp" alt="Illustrated portrait of Vaibhav Patel" width="220">
+
+### BUILDING A STRONG PROGRAMMING FOUNDATION
+
+</div>
+
+My current priority is strengthening my programming fundamentals with **Java** before moving towards Data Structures and Algorithms.
+
+| Learning Area | Current Status |
+|:---|:---|
+| HTML | Completed |
+| CSS | Completed |
+| Java | Currently Learning |
+| Data Structures & Algorithms | Next Goal |
+
+**Current focus:** Java fundamentals, object-oriented programming and problem-solving skills.
 
 ---
 
-## 03 / FEATURED PROJECTS — 08 BUILDS
+## 03 / FEATURED PROJECTS
 
-<details open>
-<summary><strong>01 / Personal Developer Portfolio</strong></summary>
+A collection of projects built around web development, data analytics, artificial intelligence, computer vision, automation and practical problem solving.
+
+### 01 — PERSONAL DEVELOPER PORTFOLIO
 
 **My Personal Website | Projects, Skills & Development Journey**
 
 A personal developer portfolio showcasing my technical skills, featured projects, education, leadership experience and learning journey.
 
-`React` `JavaScript` `HTML` `CSS` `Vercel`
+**Key Highlights**
+- Personal Developer Introduction
+- Featured Projects Showcase
+- Technical Skills & Tech Stack
+- Education & Leadership Experience
+- Responsive Portfolio Experience
 
-[🚀 Live Demo](https://vaibhav-patel-portfolio-two.vercel.app) · [💻 Source Code](https://github.com/vaibhavgangwar081-ops/vaibhav-patel-portfolio)
-</details>
+**Technologies:** `React` `JavaScript` `HTML` `CSS` `Vercel`
 
-<details open>
-<summary><strong>02 / Smart Library Analytics</strong></summary>
+<div align="center">
+
+[**LIVE DEMO ↗**](https://vaibhav-patel-portfolio-two.vercel.app) &nbsp; • &nbsp; [**SOURCE CODE ↗**](https://github.com/vaibhavgangwar081-ops/vaibhav-patel-portfolio)
+
+</div>
+
+---
+
+### 02 — SMART LIBRARY ANALYTICS
 
 **Data-Driven Library Management & Analytics Dashboard**
 
 A web-based library analytics system designed to analyze book circulation, track borrowing activities and generate meaningful insights from library data.
 
-**Key features:** Interactive analytics dashboard, book and library records management, data visualization, borrowing and return tracking, loan status analysis and admin login system.
+**Key Features**
+- Interactive Analytics Dashboard
+- Book & Library Records Management
+- Data Visualization and Statistics
+- Borrowing and Return Tracking
+- Loan Status Analysis
+- Admin Login System
 
-`Python` `Flask` `Pandas` `NumPy` `Matplotlib` `Seaborn` `HTML` `CSS`
+**Technologies:** `Python` `Flask` `Pandas` `NumPy` `Matplotlib` `Seaborn` `HTML` `CSS`
 
-[🚀 Live Demo](https://vaibhavgangwar.pythonanywhere.com)
-</details>
+<div align="center">
 
-<details>
-<summary><strong>03 / Kisan Setu 3.0</strong></summary>
+[**LIVE DEMO ↗**](https://vaibhavgangwar.pythonanywhere.com)
+
+</div>
+
+---
+
+### 03 — KISAN SETU 3.0
 
 **Digital Agricultural Marketplace**
 
 A platform concept designed to connect farmers and buyers directly, with a focus on transparent agricultural trade and better market access.
 
-`HTML` `CSS` `JavaScript` `AI Concepts` `Agriculture`
+**Technologies:** `HTML` `CSS` `JavaScript` `AI Concepts` `Agriculture`
 
-[View Repository](https://github.com/vaibhavgangwar081-ops/Kisan-setu-3.0)
-</details>
+<div align="center">
 
-<details>
-<summary><strong>04 / No Phone Zone</strong></summary>
+[**SOURCE CODE ↗**](https://github.com/vaibhavgangwar081-ops/Kisan-setu-3.0)
+
+</div>
+
+---
+
+### 04 — NO PHONE ZONE
 
 **Computer Vision Based Detection System**
 
 A computer-vision project that detects phone usage through a camera and triggers an automated response.
 
-`Python` `OpenCV` `YOLO` `Pygame`
-</details>
+**Technologies:** `Python` `OpenCV` `YOLO` `Pygame`
 
-<details>
-<summary><strong>05 / VoltPrecision</strong></summary>
+---
+
+### 05 — VOLTPRECISION
 
 **Smart Hostel Energy Monitoring**
 
 A dashboard designed to monitor electricity consumption and identify abnormal usage patterns using real-time data.
 
-`HTML` `CSS` `JavaScript` `Firebase` `IoT`
-</details>
+**Technologies:** `HTML` `CSS` `JavaScript` `Firebase` `IoT`
 
-<details>
-<summary><strong>06 / AI Autonomous Campus Shuttle</strong></summary>
+---
+
+### 06 — AI AUTONOMOUS CAMPUS SHUTTLE
 
 **Smart Campus Mobility Concept**
 
 An autonomous campus transportation concept featuring predefined university stops and a monitoring dashboard.
 
-`AI Concepts` `Smart Mobility` `Automation`
-</details>
+**Technologies:** `AI Concepts` `Smart Mobility` `Automation`
 
-<details>
-<summary><strong>07 / ESP32 Emotion Bot</strong></summary>
+---
+
+### 07 — ESP32 EMOTION BOT
 
 **Interactive Embedded System**
 
 An ESP32-based project using an OLED display to represent different emotional states and respond to interaction.
 
-`ESP32` `OLED` `Wokwi` `Embedded Systems`
-</details>
+**Technologies:** `ESP32` `OLED` `Wokwi` `Embedded Systems`
 
-<details>
-<summary><strong>08 / Invertis Prep</strong></summary>
+---
+
+### 08 — INVERTIS PREP
 
 **Previous-Year Question Paper Platform**
 
 A student-focused web platform for organizing and accessing Invertis University previous-year question papers.
 
-`HTML` `CSS` `Web Development`
-</details>
+**Technologies:** `HTML` `CSS` `Web Development`
 
 ---
 
 ## 04 / TECHNOLOGY STACK
 
-| Area | Technologies |
-|---|---|
-| Programming Languages | C, Java, Python |
-| Frontend | HTML, CSS, JavaScript |
-| Backend & Database | Python, Flask, Firebase |
-| Data Analysis & Visualization | Pandas, NumPy, Matplotlib, Seaborn |
-| Tools & Workflow | VS Code, Git, GitHub |
+<img src="./stack.svg" alt="Animated Technology Stack and Developer Tools" width="100%">
+
+### PROGRAMMING LANGUAGES
+
+`C` &nbsp; `Java` &nbsp; `Python`
+
+### FRONTEND DEVELOPMENT
+
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript`
+
+### BACKEND & DATABASE
+
+`Python` &nbsp; `Flask` &nbsp; `Firebase`
+
+### DATA ANALYSIS & VISUALIZATION
+
+`Pandas` &nbsp; `NumPy` &nbsp; `Matplotlib` &nbsp; `Seaborn`
+
+### DEVELOPMENT TOOLS
+
+`VS Code` &nbsp; `Git` &nbsp; `GitHub`
+
+---
+
+## 05 / LEARNING ROADMAP
+
+### THE JOURNEY AHEAD
+
+| Technology / Skill | Progress |
+|:---|:---|
+| HTML | Completed |
+| CSS | Completed |
+| Java | Currently Learning |
+| DSA | Next |
+
+### JAVA → DATA STRUCTURES & ALGORITHMS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,flask,firebase,vscode,git,github" alt="Technology icons"/>
+**01 — PROGRAMMING FUNDAMENTALS**
+
+↓
+
+**02 — OBJECT-ORIENTED PROGRAMMING**
+
+↓
+
+**03 — PROBLEM SOLVING**
+
+↓
+
+**04 — DATA STRUCTURES & ALGORITHMS**
+
+↓
+
+**05 — STRONGER DEVELOPMENT PROJECTS**
+
+</div>
+
+My goal is to develop strong programming fundamentals, improve logical thinking and build increasingly capable software projects.
+
+---
+
+## 06 / DEVELOPER IDENTITY
+
+<div align="center">
+
+<img src="./id-dashboard.svg" alt="Vaibhav Patel — Animated Developer Identity Card" width="100%">
+
+### VAIBHAV PATEL
+
+**B.Tech Computer Science Engineering Student**
+
+[GitHub Profile ↗](https://github.com/vaibhavgangwar081-ops)
+
+`LEARN` &nbsp; `BUILD` &nbsp; `INNOVATE`
 
 </div>
 
 ---
 
-## 05 / DEVELOPER ID
-
-<div align="center">
-<img src="assets/id-dashboard.svg" width="100%" alt="Vaibhav Patel developer ID"/>
-</div>
-
----
-
-## 06 / CONNECT — BUILD. SHARE. GROW.
-
-<div align="center">
-<img src="assets/connect.svg" width="100%" alt="Connect with Vaibhav"/>
-
-<img src="assets/vaibhav-pointing.webp" width="360" alt="Vaibhav pointing toward GitHub"/>
-
-<a href="https://github.com/vaibhavgangwar081-ops">
-<img src="https://img.shields.io/badge/GITHUB-VAIBHAVGANGWAR081--OPS-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
-</a>
-
-**Explore the work and follow along.**
-
-</div>
-
----
+## 07 / LET'S CONNECT
 
 <div align="center">
 
-`UNDERSTAND → BUILD → BREAK → FIX → IMPROVE`
+<img src="./connect.svg" alt="Vaibhav Patel pointing towards social connection cards" width="100%">
 
-<sub>Built with curiosity, consistency and iteration.</sub>
+# BUILD. SHARE. GROW.
 
-</div>
+I'm always interested in exploring ideas, learning new technologies and building meaningful projects.
+
+### FIND ME ON GITHUB
+
+[![Git
