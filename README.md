@@ -11,6 +11,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-070b16?style=flat-square&logo=github&logoColor=f5f7ff)](https://github.com/vaibhavgangwar081-ops)
 [![Portfolio](https://img.shields.io/badge/Portfolio-247bff?style=flat-square&logo=vercel&logoColor=white)](https://vaibhav-patel-portfolio-two.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-VAIBHAV%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-patel-2612053b8/)
 
 <br>
 
@@ -384,6 +385,8 @@ I'm always interested in exploring ideas, learning new technologies and building
 [![GitHub](https://img.shields.io/badge/GITHUB-VAIBHAV%20PATEL-070b16?style=for-the-badge&logo=github&logoColor=f5f7ff)](https://github.com/vaibhavgangwar081-ops)
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-247bff?style=for-the-badge&logo=vercel&logoColor=white)](https://vaibhav-patel-portfolio-two.vercel.app)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-VAIBHAV%20PATEL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-patel-2612053b8/)
 
 <br>
 
